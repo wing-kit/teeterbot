@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>teeterbot_gazebo</name>
+  <version>0.0.0</version>
+  <description>
+    Gazebo plugins for teeterbot
+  </description>
+  <maintainer email="mradov@gmail.com">Micho Radovnikovich</maintainer>
+  <license>BSD</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <depend>teeterbot_description</depend>
+
+  <exec_depend>ros_gz_sim</exec_depend>
+  <exec_depend>ros_gz_bridge</exec_depend>
+
+  <depend condition="$ROS_DISTRO == humble">ignition-gazebo6</depend>
+  <depend condition="$ROS_DISTRO == humble">gz-plugin</depend>
+
+  <depend condition="$ROS_DISTRO == jazzy">gz_sim_vendor</depend>
+  <depend condition="$ROS_DISTRO == jazzy">gz_plugin_vendor</depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>
